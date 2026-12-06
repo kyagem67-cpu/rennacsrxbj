@@ -1,0 +1,8 @@
+{
+  "name": "jbxr-forensic-scanner-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JBXR Forensic Scanner invitation, download and consent-based report portal",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22.5.0" }
+}
